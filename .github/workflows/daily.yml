@@ -1,0 +1,27 @@
+name: daily
+on:
+  schedule: [{ cron: '30 6 * * 2-6' }]      # 09:30 in Nairobi, the morning after each weekday
+  workflow_dispatch:
+permissions: { contents: write, issues: write }
+concurrency: daily                           # never two at once
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4            # the results live on their own branch, away from the code
+        with: { ref: data, path: store }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: python run.py
+      - name: save
+        if: always()
+        working-directory: store
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add rates.csv README.md
+          git diff --cached --quiet || (git commit -m "Rates for $(tail -1 rates.csv | cut -d, -f1)" && git push)
+      - name: open an issue for a new alert
+        run: if [ -f store/alert.txt ]; then gh issue create --title "$(head -1 store/alert.txt)" --body-file store/alert.txt; fi
+        env: { GH_TOKEN: '${{ github.token }}' }
