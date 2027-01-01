@@ -1,24 +1,25 @@
-# African currencies on 2026-12-31
+# African currencies on 2027-01-01
 
 **All checks passed.**
 
 | currency | for one US dollar | since the day before | over a year |
 | --- | ---: | ---: | ---: |
-| Kenyan shilling | 129.98 | +0.0% | -0.6% |
-| Ugandan shilling | 4,331.64 | -0.2% | -16.4% |
-| Tanzanian shilling | 2,814.55 | -0.1% | -12.5% |
-| Rwandan franc | 1,480.92 | +0.1% | -1.8% |
-| Ethiopian birr | 163.53 | -0.9% | -4.8% |
-| Nigerian naira | 1,390.26 | +0.1% | +4.3% |
-| Ghanaian cedi | 11.82 | +0.2% | -11.2% |
-| Zambian kwacha | 22.60 | +1.1% | -1.6% |
-| Egyptian pound | 53.48 | +0.6% | -10.8% |
-| South African rand | 18.00 | -0.6% | -7.8% |
+| Kenyan shilling | 130.03 | -0.0% | -0.8% |
+| Ugandan shilling | 4,341.37 | -0.2% | -16.6% |
+| Tanzanian shilling | 2,820.67 | -0.2% | -12.4% |
+| Rwandan franc | 1,480.11 | +0.1% | -1.5% |
+| Ethiopian birr | 161.98 | +1.0% | -4.1% |
+| Nigerian naira | 1,388.62 | +0.1% | +4.1% |
+| Ghanaian cedi | 11.59 | +2.0% | -9.4% |
+| Zambian kwacha | 22.52 | +0.3% | -1.2% |
+| Egyptian pound | 53.31 | +0.3% | -10.5% |
+| South African rand | 18.06 | -0.4% | -8.5% |
 
 ## Days far outside the normal range
 
 | day | currency | move | times its usual size | what happened next |
 | --- | --- | ---: | ---: | --- |
+| 2027-01-01 | Ghanaian cedi | +2.0% | 6 | too soon to say |
 | 2026-12-16 | Tanzanian shilling | -1.4% | 7 | stayed |
 | 2026-10-26 | Nigerian naira | -1.1% | 5 | stayed |
 | 2026-10-26 | Ugandan shilling | -3.0% | 5 | came back: maybe a data error |
